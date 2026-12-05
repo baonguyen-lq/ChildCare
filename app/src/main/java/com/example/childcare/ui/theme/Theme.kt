@@ -9,24 +9,33 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
+import com.example.theme.ChCaPrimitiveColors
 import com.example.theme.ChCaTheme
 
 private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80,
+    primary = ChCaPrimitiveColors.PrimaryDark,
+    secondary = ChCaPrimitiveColors.Terracotta,
+    background = ChCaPrimitiveColors.BackgroundDark,
+    surface = ChCaPrimitiveColors.SurfaceDark,
+    onPrimary = ChCaPrimitiveColors.OnPrimaryDark,
+    onBackground = ChCaPrimitiveColors.OnBackgroundDark,
+    onSurface = ChCaPrimitiveColors.OnBackgroundDark,
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40,
+    primary = ChCaPrimitiveColors.PrimaryLight,
+    secondary = ChCaPrimitiveColors.Terracotta,
+    background = ChCaPrimitiveColors.BackgroundLight,
+    surface = ChCaPrimitiveColors.SurfaceLight,
+    onPrimary = ChCaPrimitiveColors.OnPrimaryLight,
+    onBackground = ChCaPrimitiveColors.OnBackgroundLight,
+    onSurface = ChCaPrimitiveColors.OnBackgroundLight,
 )
 
 @Composable
 fun ChildCareTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    dynamicColor: Boolean = true,
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit,
 ) {
     val colorScheme = when {

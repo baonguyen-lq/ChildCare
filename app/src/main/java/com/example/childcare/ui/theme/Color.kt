@@ -1,11 +1,20 @@
 package com.example.childcare.ui.theme
 
-import androidx.compose.ui.graphics.Color
+import com.example.theme.ChCaPrimitiveColors
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val SageGreen = ChCaPrimitiveColors.SageGreen
+val Terracotta = ChCaPrimitiveColors.Terracotta
+val Cream = ChCaPrimitiveColors.Cream
+val TextCharcoal = ChCaPrimitiveColors.TextCharcoal
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val PrimaryLight = ChCaPrimitiveColors.PrimaryLight
+val BackgroundLight = ChCaPrimitiveColors.BackgroundLight
+val SurfaceLight = ChCaPrimitiveColors.SurfaceLight
+val OnPrimaryLight = ChCaPrimitiveColors.OnPrimaryLight
+val OnBackgroundLight = ChCaPrimitiveColors.OnBackgroundLight
+
+val PrimaryDark = ChCaPrimitiveColors.PrimaryDark
+val BackgroundDark = ChCaPrimitiveColors.BackgroundDark
+val SurfaceDark = ChCaPrimitiveColors.SurfaceDark
+val OnPrimaryDark = ChCaPrimitiveColors.OnPrimaryDark
+val OnBackgroundDark = ChCaPrimitiveColors.OnBackgroundDark

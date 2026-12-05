@@ -1,17 +1,15 @@
 package com.example.childcare.ui.theme
 
 import androidx.compose.material3.Typography
-import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.font.FontFamily
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.sp
+import com.example.theme.defaultChCaTypography
+
+private val tokens = defaultChCaTypography
 
 val Typography = Typography(
-    bodyLarge = TextStyle(
-        fontFamily = FontFamily.Default,
-        fontWeight = FontWeight.Normal,
-        fontSize = 16.sp,
-        lineHeight = 24.sp,
-        letterSpacing = 0.5.sp,
-    ),
+    headlineLarge = tokens.h1,
+    headlineMedium = tokens.h2,
+    headlineSmall = tokens.h3,
+    bodyLarge = tokens.bodyMedium,
+    bodyMedium = tokens.bodySmall,
+    labelSmall = tokens.caption,
 )
