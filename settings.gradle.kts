@@ -26,3 +26,4 @@ rootProject.name = "Child Care"
 include(":app")
 include(":ui-components")
 include(":theme")
+
