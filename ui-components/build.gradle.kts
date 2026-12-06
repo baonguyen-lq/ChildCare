@@ -25,7 +25,12 @@ android {
 
 dependencies {
     implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.compose.runtime.runtime)
+    implementation(libs.androidx.compose.ui.ui.graphics)
     implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.foundation.layout)
+    implementation(libs.androidx.material3)
+    implementation(libs.foundation)
     implementation(libs.material)
 
     implementation(platform(libs.androidx.compose.bom))
@@ -35,12 +40,14 @@ dependencies {
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.compose.runtime)
     implementation(libs.androidx.compose.foundation)
+    implementation(libs.ui)
 
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
+    implementation("androidx.compose.material:material-icons-core")
 
     implementation(project(":theme"))
 }
